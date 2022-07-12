@@ -7,7 +7,7 @@ This is a step-by-step guide of how I set up and configure my working environmen
 The aim of this project is to design a gripping feedback from the Franka Emika Panda robot to a multi-sensory feedback glove TouchDIVER, designed by Weart.
 
 ## Guides
-This guide should take you from installing necessary packages to configuring the environments you'll be working on. While some steps are not explicitly mentioned here, the key steps are explained to the best of my abilities.
+This guide should take you from installing necessary packages to configuring the environments you'll be working on. Some initial steps such as installing ROS and Ubuntu are already covered in more detailed tutorials so I won't be going into detail but there will be links and explanations in the following sections.
 
 ## System Architecture
 The system works on a Windows computer with a virtual machine (Oracle VM in this case) running the latest version of Ubuntu, which is 20.04 at the moment.
